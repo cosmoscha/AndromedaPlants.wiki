@@ -8,30 +8,26 @@ DATABASE SCHEMA
 | username    | string    | not null, unique |
 | email       | string    | not null, unique |
 | hashedPassword | string | not null |
-| profilePhotoUrl | string |  |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 * unique constraint on `username`
 * unique constraint on `email`
-* SQLAlchemy `hasMany` `Posts` association
-* SQLAlchemy `hasMany` `Comments` association
-* SQLAlchemy `hasMany` `Likes` association
-* SQLAlchemy `hasMany` `Follows` association
+* SQLAlchemy `hasMany` `Products` association
+* SQLAlchemy `hasMany` `Reviews` association
+* SQLAlchemy `hasMany` `Ratings` association
 
 
-## `Posts`
+## `Products`
 | column name | data type | details               |
 | ----------- | --------- | --------------------- |
 | id          | integer    | not null, primary key |
-| userId      | integer    | not null, foreign key |
-| caption     | text       |  |
+| description     | text       |not null |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
-* `userId` references `Users` table
+
 * SQLAlchemy `belongsTo` `Users` association
-* SQLAlchemy `hasMany` `Photos` association
-* SQLAlchemy `hasMany` `Comments` association
-* SQLAlchemy `hasMAny` `Likes` association
+* SQLAlchemy `hasMany` `Reviews` association
+* SQLAlchemy `hasMAny` `Photos` association
 
 
 ## `Photos`
@@ -40,44 +36,33 @@ DATABASE SCHEMA
 | id          | integer    | not null, primary key |
 | postId      | integer    | not null, foreign key |
 | photoKey     | string(S3)  | not null |
-* `postId` references `Posts` table
+* `postId` references `Products` table
 * `photoKey` references `Amazon S3`
-* SQLAlchemy `belongsTo` `Posts` association
+* SQLAlchemy `belongsTo` `Products` association
 
 
-## `Comments`
+## `Reviews`
 | column name | data type | details               |
 | ----------- | --------- | --------------------- |
 | id          | integer    | not null, primary key |
-| postId      | integer    | not null, foreign key |
+|productId      | integer    | not null, foreign key |
 | userId      | integer    | not null, foreign key |
 | content     | text       | not null |
 * `userId` references `Users` table
-* `postId` references `Posts` table
 * SQLAlchemy `belongsTo` `Users` association
-* SQLAlchemy `belongsTo` `Posts` association
-* SQLAlchemy `hasMany` `Likes` association
+* `productId` references `Products` table
+* SQLAlchemy `belongsTo` `Products` association
+* SQLAlchemy `hasOne` `Ratings` association
 
-## `Likes`
+## `Ratings`
 | column name | data type | details               |
 | ----------- | --------- | --------------------- |
 | id          | integer    | not null, primary key |
 | userId      | integer    | not null, foreign key |
-| postId   | integer    | foreign key |
-| commentId   | integer    | foreign key |
+| reviewId   | integer    | foreign key |
+
 * `userId` references `Users` table
  * SQLAlchemy `belongsTo` `Users` table 
-* `postId` references `Posts` table 
- * SQLAlchemy `belongsTo` `Posts` table
-* `commentId` references `Comments` table
- * SQLAlchemy `belongsTo` `Comments` table 
+* `reviewId` references `Reviews` table 
+ * SQLAlchemy `belongsTo` `Reviews` table
 
-## `Follows`
-| column name | data type | details               |
-| ----------- | --------- | --------------------- |
-| id          | integer    | not null, primary key |
-| followerId  | integer   | not null, foreign key |
-| followedId  | integer   | not null, foreign key |
-* `followerId` references `Users` table
-* `followedId` references `Users` table
-* SQLAlchemy `belongsTo` `Users` association
