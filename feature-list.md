@@ -24,7 +24,6 @@ Todo-list-
 * photos for the products will be stored in AWS
 * users have no need to upload their own photos
 
-
 ### 4. reviews/ratings
 * review/rating section to see review/rating of others and make your own review sorted by date
 * Ability to edit reviews/ratings of just that logged in user
@@ -37,6 +36,8 @@ Todo-list-
 ### 6. products
 * product with photo(s) of the product
 * Size of the product
+* description of the care requirements of the product
+* (optional) ability to filter products by classification
 
 
 ### 7. (optional) searchbar
