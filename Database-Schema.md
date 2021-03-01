@@ -34,6 +34,7 @@ DATABASE SCHEMA
 | ----------- | --------- | --------------------- |
 | id          | integer    | not null, primary key |
 | description     | text       |not null |
+| hasPurch     | boolean       |not null |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
