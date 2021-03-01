@@ -12,7 +12,7 @@ DATABASE SCHEMA
 | updatedAt | datetime | not null |
 * unique constraint on `username`
 * unique constraint on `email`
-* SQLAlchemy `hasMany` `Products` association
+* SQLAlchemy `belongsToMany` `Products` association
 * SQLAlchemy `hasMany` `Reviews` association
 * SQLAlchemy `hasMany` `Ratings` association
 
@@ -26,9 +26,22 @@ DATABASE SCHEMA
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
-* SQLAlchemy `belongsTo` `Users` association
+* SQLAlchemy `belongsToMany` `Users` association
 * SQLAlchemy `hasMany` `Reviews` association
 * SQLAlchemy `hasMAny` `Photos` association
+
+## `userProducts`
+| column name | data type | details               |
+| ----------- | --------- | --------------------- |
+| id          | integer    | not null, primary key |
+| productId     | integer  |not null, foreign key |
+| userId     | integer  |not null, foreign key |
+| createdAt | datetime | not null |
+| updatedAt | datetime | not null |
+
+
+* `productId` references `Products` table
+* `userId` references `Users` table
 
 
 ## `tags`
@@ -66,6 +79,10 @@ DATABASE SCHEMA
 * `photoKey` references `Amazon S3`
 * SQLAlchemy `belongsTo` `Products` association
 
+
+***
+
+maybe have(?)
 
 ## `Reviews`
 | column name | data type | details               |
