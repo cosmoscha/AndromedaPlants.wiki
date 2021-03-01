@@ -15,7 +15,19 @@ DATABASE SCHEMA
 * SQLAlchemy `hasMany` `Products` association
 * SQLAlchemy `hasMany` `Reviews` association
 * SQLAlchemy `hasMany` `Ratings` association
+* SQLAlchemy `hasOne` `SCarts` association
 
+## `SCarts`
+| column name | data type | details               |
+| ----------- | --------- | --------------------- |
+| id          | integer    | not null, primary key |
+| userId      | integer    | not null, foreign key |
+| createdAt | datetime | not null |
+| updatedAt | datetime | not null |
+
+* `userId` references `Users` table
+* SQLAlchemy `belongsTo` `Users` association
+* SQLAlchemy `hasMany` `Products` association
 
 ## `Products`
 | column name | data type | details               |
@@ -25,9 +37,11 @@ DATABASE SCHEMA
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
+* SQLAlchemy `belongsTo` `SCarts` association
 * SQLAlchemy `belongsTo` `Users` association
 * SQLAlchemy `hasMany` `Reviews` association
 * SQLAlchemy `hasMAny` `Photos` association
+
 
 
 ## `Photos`
