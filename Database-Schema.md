@@ -36,6 +36,8 @@ DATABASE SCHEMA
 | id          | integer    | not null, primary key |
 | productId     | integer  |not null, foreign key |
 | userId     | integer  |not null, foreign key |
+| reviews     | text      |nullable |
+| ratings    |integer     |nullable |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
