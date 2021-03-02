@@ -184,6 +184,40 @@ As a logged-in user, I want to logout via a button on the navigation bar, so tha
    - **When** I hit the logout button
    - **Then** the server will redirect to the root '/' route
 
+# Users
+
+---
+
+## Buyer questions
+
+- what will unauthorized buyers be able to do?
+
+  - users should be able to view and purchase products
+
+- what will authorized buyers be able to do?
+
+  - authorized users will be able to store their address for faster checkout as well as leave reviews and ratings on products already purchased
+
+- how will buyers discover products available for purchase?
+
+  - buyers can either navigate the sidebar or search for the product they want
+
+- what inputs can buyers make?
+
+  --buyers can add items to a shopping cart
+
+## Buyers Acceptance Criteria
+
+1. **Given** that im a logged-in buyer
+
+   - **When** I checkout my products
+   - **Then** the userProduct entries will be created and saved in the database
+
+2. **Given** that im a logged-in buyer
+
+   - **When** I checkout my products
+   - **Then** I will have my previous address saved or have the option to save my address for future use
+
 # Products
 
 ---
