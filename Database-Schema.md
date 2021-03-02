@@ -1,5 +1,5 @@
 DATABASE SCHEMA
-https://github.com/cosmoscha/AndromedaPlants/files/6070166/Untitled.pdf
+![andromeda plants diagram](https://user-images.githubusercontent.com/67036337/109681549-948d8b80-7b4b-11eb-91ce-0975836f2b79.png)
 
 ## `Users`
 | column name | data type | details               |
