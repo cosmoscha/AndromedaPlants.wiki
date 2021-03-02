@@ -251,7 +251,48 @@ As a logged-in user, I want to logout via a button on the navigation bar, so tha
 
 - What information will products contain?
 
-  - products will have a description, the name, and the photo of the product
+  - products will have a description, the name, and the photo of the product as well as the quantity available 
+  - products will have a review and rating from other users
+
+## Products Acceptance Criteria
+
+1. **Given** that im a logged-out buyer
+
+   - **When** I navigate through the site
+   - **Then** I will be able to view all products available
+
+2. **Given** that im a logged-out buyer
+
+   - **When** I navigate to the product
+   - **Then** I will be able to view details about the product
+
+3. **Given** that im a logged-in buyer
+
+   - **When** I navigate to the product
+   - **Then** I will be able to post reviews and ratings on previously purchased products
+
+
+# Search for users (and tags)
+
+As a logged-in user, I want to be able to search for other users (and posts related to a tag)
+
+## Questions
+ * What routes will be used for searching?
+    * The `/search?=` route will be used to search for products
+ * What will users see after a search query?
+    * Users will see only a username, profile picture
+ * What will happen if you search for a user that does not exist?
+    * Users will see a message that states, `User not found`
+ * How will users be able to search for other users?
+    * Users will search for other users by username
+
+## Acceptance Criteria
+ 1. Given that I'm a logged-in user and
+    * When I'm on the `/` route
+    * Then I will see a search bar at the top of the page that I can fill out with a search term
+    * And when I press `Enter`, I will be redirected to the `/search?=` route
+ 2. When I'm on the `/search?=` route
+    * Then I will see a list of all users with usernames that match the search query
 
 
 
