@@ -231,7 +231,7 @@ As a logged-in user, I want to logout via a button on the navigation bar, so tha
 4. **Given** that im a logged-in buyer
    
    - **When** I add items to the shopping cart
-   - **Then** an Orders table with a user and product key will be created
+   - **Then** an Orders table with a user and product key will be created OR I will store it in the sessionStore
 
 5. **Given** that im a logged-in buyer
    
@@ -246,7 +246,14 @@ As a logged-in user, I want to logout via a button on the navigation bar, so tha
 ## Product questions
 
 - who will be able to view products?
-  - q
+
+  - anyone can view the products
+
+- What information will products contain?
+
+  - products will have a description, the name, and the photo of the product
+
+
 
 
 
