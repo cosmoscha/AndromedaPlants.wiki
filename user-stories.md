@@ -18,10 +18,6 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 
   - User will be redirected to the "/" route
 
-- Will we allow OAuth authentication via a third party?
-
-  - No
-
 - What happens if the user doesn't exist yet?
 
   - Display the message "User authentication failed. Please try again."
@@ -30,11 +26,8 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 
   - Display the message "User authentication failed. Please try again."
 
-- Should this story include allowing a user to reset their password?
-
-  - Not yet -- maybe in a future story
-
 - Should logging in use session-based or use token-based authentication?
+
   - We will use token-based authorization for now
 
 ## Login Acceptance Criteria
@@ -61,7 +54,7 @@ As an unauthorized user, I want to be able to login to the website via a form, s
    - **When** I refresh the homepage at the "/" route
    - **Then** I will still be logged in
 
-6. **Given** that I am an unathorized user
+6. **Given** that I am an unauthorized user
    - **When** I am at the "/login" route
    - **Then** I can click a button to register an account at the "/register" route
 
@@ -88,10 +81,6 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
 
   - The user should be redirected to "/" route
 
-- Will we allow OAuth authentication via a third party?
-
-  - Not yet -- maybe in a future story
-
 - What happens if the user with the username or email already exists?
 
   - If the username exists, the user will be prompted with a message that says "That username already exists, please choose another"
@@ -99,7 +88,7 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
   - The correct form fields will not reset except for the ones that drew an error
 
 - What happens if the user enters the wrong password confirmation?
-  - The user will be prompted with a message that says "Passwords must match, learn to read before proceeding. This website is lost on you."
+  - The user will be prompted with a message that says "Passwords must match"
 
 ## Signup Acceptance Criteria
 
@@ -144,10 +133,6 @@ As a first-time user who just wants to demo Bluebird, I want to be able to try o
 
   - User will be redirected to the "/" route
 
-- Will we allow OAuth authentication via a third party?
-
-  - Not yet -- we haven't learned it
-
 - What happens if the user doesn't exist yet?
 
   - Display the message User authentication failed. Please try again.
@@ -155,10 +140,6 @@ As a first-time user who just wants to demo Bluebird, I want to be able to try o
 - What happens if the user enters the wrong password?
 
   - Display the message User authentication failed. Please try again.
-
-- Should this story include allowing a user to reset their password?
-
-  - Not yet -- maybe in a future story
 
 - Should logging in use session-based or use token-based authentication?
   - We will use token-based authorization for now
@@ -189,7 +170,7 @@ As a logged-in user, I want to logout via a button on the navigation bar, so tha
 
 - where will the user redirect after logging out?
 
-  - redirect to the root '/' route as an unathorized user
+  - redirect to the root '/' route as an unauthorized user
 
 ## Logout Acceptance Criteria
 
@@ -202,3 +183,8 @@ As a logged-in user, I want to logout via a button on the navigation bar, so tha
 
    - **When** I hit the logout button
    - **Then** the server will redirect to the root '/' route
+
+# Products
+
+
+
