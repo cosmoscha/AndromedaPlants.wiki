@@ -184,7 +184,7 @@ As a logged-in user, I want to logout via a button on the navigation bar, so tha
    - **When** I hit the logout button
    - **Then** the server will redirect to the root '/' route
 
-# Users
+# Buyers
 
 ---
 
@@ -202,6 +202,11 @@ As a logged-in user, I want to logout via a button on the navigation bar, so tha
 
   - buyers can either navigate the sidebar or search for the product they want
 
+- how will buyers be able to purchase products?
+
+  -buyers will add products to their shopping cart and check them out to purchase them
+
+
 - what inputs can buyers make?
 
   --buyers can add items to a shopping cart
@@ -217,6 +222,22 @@ As a logged-in user, I want to logout via a button on the navigation bar, so tha
 
    - **When** I checkout my products
    - **Then** I will have my previous address saved or have the option to save my address for future use
+
+3. **Given** that im a logged-out buyer
+   
+   - **When** I navigate the website
+   - **Then** I will still have access to view the products
+
+4. **Given** that im a logged-in buyer
+   
+   - **When** I add items to the shopping cart
+   - **Then** an Orders table with a user and product key will be created
+
+5. **Given** that im a logged-in buyer
+   
+   - **When** I checkout items
+   - **Then** entries for userProducts(purchase history) will be created and Orders entries related to that user will be deleted
+
 
 # Products
 
