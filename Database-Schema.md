@@ -1,6 +1,6 @@
 DATABASE SCHEMA
 
-![andromedaDia](https://user-images.githubusercontent.com/67036337/109686995-d240e300-7b50-11eb-8884-df3abc7dfba7.png)
+
 ## `Users`
 | column name | data type | details               |
 | ----------- | --------- | --------------------- |
@@ -22,7 +22,7 @@ DATABASE SCHEMA
 | ----------- | --------- | --------------------- |
 | id          | integer    | not null, primary key |
 | description     | text       |not null |
-| hasPurch     | boolean       |not null |
+| quantity     | integer       |not null |
 | createdAt | datetime | not null |
 | updatedAt | datetime | not null |
 
@@ -45,19 +45,6 @@ DATABASE SCHEMA
 * `productId` references `Products` table
 * `userId` references `Users` table
 
-## `Orders`
-| column name | data type | details               |
-| ----------- | --------- | --------------------- |
-| id          | integer    | not null, primary key |
-| productId     | integer  |not null, foreign key |
-| userId     | integer  |not null, foreign key |
-|quantity    | integer  |not null |
-| createdAt | datetime | not null |
-| updatedAt | datetime | not null |
-
-
-* `productId` references `Products` table
-* `userId` references `Users` table
 
 ## `tags`
 | column name | data type | details               |
