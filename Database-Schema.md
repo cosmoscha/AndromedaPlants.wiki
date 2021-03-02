@@ -1,6 +1,6 @@
 DATABASE SCHEMA
-![andromeda plants diagram](https://user-images.githubusercontent.com/67036337/109681549-948d8b80-7b4b-11eb-91ce-0975836f2b79.png)
 
+![andromedaDia](https://user-images.githubusercontent.com/67036337/109686995-d240e300-7b50-11eb-8884-df3abc7dfba7.png)
 ## `Users`
 | column name | data type | details               |
 | ----------- | --------- | --------------------- |
