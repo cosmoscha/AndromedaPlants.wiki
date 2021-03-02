@@ -1,5 +1,7 @@
 DATABASE SCHEMA
 
+![andromedaDb](https://user-images.githubusercontent.com/67036337/109692998-218a1200-7b57-11eb-848f-fbf9a3086f6e.png)
+
 
 ## `Users`
 | column name | data type | details               |
