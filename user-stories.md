@@ -186,5 +186,12 @@ As a logged-in user, I want to logout via a button on the navigation bar, so tha
 
 # Products
 
+---
+
+## Product questions
+
+- who will be able to view products?
+  - q
+
 
 
