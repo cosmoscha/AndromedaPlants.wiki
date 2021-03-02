@@ -36,6 +36,7 @@ DATABASE SCHEMA
 | id          | integer    | not null, primary key |
 | productId     | integer  |not null, foreign key |
 | userId     | integer  |not null, foreign key |
+|quantity    | integer  |not null |
 | reviews     | text      |nullable |
 | ratings    |integer     |nullable |
 | createdAt | datetime | not null |
@@ -45,6 +46,19 @@ DATABASE SCHEMA
 * `productId` references `Products` table
 * `userId` references `Users` table
 
+## `Orders`
+| column name | data type | details               |
+| ----------- | --------- | --------------------- |
+| id          | integer    | not null, primary key |
+| productId     | integer  |not null, foreign key |
+| userId     | integer  |not null, foreign key |
+|quantity    | integer  |not null |
+| createdAt | datetime | not null |
+| updatedAt | datetime | not null |
+
+
+* `productId` references `Products` table
+* `userId` references `Users` table
 
 ## `tags`
 | column name | data type | details               |
